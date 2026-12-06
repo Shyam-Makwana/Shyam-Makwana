@@ -25,6 +25,8 @@
 | [Corona Map](https://corona-map.shyammakwana.com) | A week by week record of COVID-19 for every country, with a replayable world map and comparisons. | React, TypeScript, D3 |
 | [GraphQL Playground](https://graphql.shyammakwana.com) | A live GraphQL API for game reviews with autocomplete, schema docs, history and real mutations. | React, GraphQL Yoga, Cloudflare Workers |
 | [Text Utility](https://text.shyammakwana.com) | Clean up, convert and count text: change case, sort lines, find and replace, encode and compare. | React, TypeScript |
+| [All In One Compiler](https://compiler.shyammakwana.com) | Compiler design tools: FIRST and FOLLOW, left recursion, left factoring, LL(1) tables with traces and a small compiler. | TypeScript, React |
+| [Hangman](https://hangman.shyammakwana.com) | A word guessing game with a daily word, categories, hints and a two player mode. | React, TypeScript, SVG |
 | [Bitwarden Duplicate Remover](https://shyammakwana.com/bitwarden-duplicate-remover/) | Finds and merges duplicate passwords in Bitwarden and Chrome exports, all in your browser. | JavaScript |
 
 More projects, including machine learning work, are on [my portfolio](https://shyammakwana.com).
