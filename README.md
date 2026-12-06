@@ -24,6 +24,7 @@
 | [Pokédex](https://pokedex.shyammakwana.com) | A fast guide to all 1025 Pokémon with stats, evolutions, compare, team check and a quiz. | React, TypeScript, Cloudflare Workers |
 | [Corona Map](https://corona-map.shyammakwana.com) | A week by week record of COVID-19 for every country, with a replayable world map and comparisons. | React, TypeScript, D3 |
 | [GraphQL Playground](https://graphql.shyammakwana.com) | A live GraphQL API for game reviews with autocomplete, schema docs, history and real mutations. | React, GraphQL Yoga, Cloudflare Workers |
+| [Text Utility](https://text.shyammakwana.com) | Clean up, convert and count text: change case, sort lines, find and replace, encode and compare. | React, TypeScript |
 | [Bitwarden Duplicate Remover](https://shyammakwana.com/bitwarden-duplicate-remover/) | Finds and merges duplicate passwords in Bitwarden and Chrome exports, all in your browser. | JavaScript |
 
 More projects, including machine learning work, are on [my portfolio](https://shyammakwana.com).
