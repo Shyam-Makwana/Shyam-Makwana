@@ -20,6 +20,7 @@
 |---|---|---|
 | [FoodSaver](https://foodsaver.shyammakwana.com) | Share extra food from events and restaurants with NGOs and people nearby, with a live map and pickup requests. | React, TypeScript, Cloudflare Workers, D1 |
 | [CyberBank](https://cyberbank.shyammakwana.com) | An online bank with accounts, transfers that need approval, disputes and statements. Try it as a customer, shop, employee or manager. | React, TypeScript, Hono, D1 |
+| [BookEasy](https://bookeasy.shyammakwana.com) | A hotel booking site with search, booking with the full price up front, hotel owner tools and admin approvals. | React, TypeScript, Hono, D1 |
 | [Pokédex](https://pokedex.shyammakwana.com) | A fast guide to all 1025 Pokémon with stats, evolutions, compare, team check and a quiz. | React, TypeScript, Cloudflare Workers |
 | [Corona Map](https://corona-map.shyammakwana.com) | A week by week record of COVID-19 for every country, with a replayable world map and comparisons. | React, TypeScript, D3 |
 | [GraphQL Playground](https://graphql.shyammakwana.com) | A live GraphQL API for game reviews with autocomplete, schema docs, history and real mutations. | React, GraphQL Yoga, Cloudflare Workers |
