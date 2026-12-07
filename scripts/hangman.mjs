@@ -102,7 +102,7 @@ async function main() {
   const md = await readFile("README.md", "utf8");
   const re = /(<!-- hangman:start -->)[\s\S]*?(<!-- hangman:end -->)/;
   await writeFile("README.md", md.replace(re, `$1\n${render(g, g.last)}\n$2`));
-  await writeFile("hangman/reply.md", `${reply}\n\n[Back to the board](https://github.com/Shyam-Makwana#play-hangman-with-everyone)\n`);
+  await writeFile("hangman/reply.md", `${reply}\n\n[Back to the board](https://github.com/Shyam-Makwana)\n`);
 }
 
 if (process.argv[2] === "init") {
