@@ -22,8 +22,8 @@
   <text x="330" y="206" class="row" style="animation-delay:0.56s"></text>
   <text x="330" y="228" class="row" style="animation-delay:0.64s"><tspan fill="#bc4c00">Live apps</tspan><tspan fill="#656d76">: </tspan><tspan fill="#1f2328"><tspan fill="#1a7f37">● 10 of 10 up</tspan> right now</tspan></text>
   <text x="330" y="250" class="row" style="animation-delay:0.72s"><tspan fill="#bc4c00">Repos</tspan><tspan fill="#656d76">: </tspan><tspan fill="#1f2328">30 public, 4 stars, 22 followers</tspan></text>
-  <text x="330" y="272" class="row" style="animation-delay:0.80s"><tspan fill="#bc4c00">Commits</tspan><tspan fill="#656d76">: </tspan><tspan fill="#1f2328">1,532 contributions in the last year</tspan></text>
-  <text x="330" y="294" class="row" style="animation-delay:0.88s"><tspan fill="#bc4c00">Langs</tspan><tspan fill="#656d76">: </tspan><tspan fill="#1f2328">TypeScript (11), JavaScript (6), Python (3)</tspan></text>
+  <text x="330" y="272" class="row" style="animation-delay:0.80s"><tspan fill="#bc4c00">Commits</tspan><tspan fill="#656d76">: </tspan><tspan fill="#1f2328">1,505 contributions in the last year</tspan></text>
+  <text x="330" y="294" class="row" style="animation-delay:0.88s"><tspan fill="#bc4c00">Langs</tspan><tspan fill="#656d76">: </tspan><tspan fill="#1f2328">TypeScript (11), JavaScript (7), Python (3)</tspan></text>
   <text x="330" y="316" class="row" style="animation-delay:0.96s"></text>
   <text x="330" y="338" class="row" style="animation-delay:1.04s"><tspan fill="#0969da">~</tspan> <tspan fill="#656d76">$</tspan> <tspan class="cursor">█</tspan></text>
 </svg>

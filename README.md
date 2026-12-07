@@ -20,18 +20,18 @@ Ten apps I built, all running for free on Cloudflare. Open any of them and click
 <!-- projects:start -->
 | App | What it does | Live check | Source |
 |---|---|---|---|
-| [**FoodSaver**](https://foodsaver.shyammakwana.com) | Share extra food with people nearby on a live map | 🟢 151 ms | [code](https://github.com/Shyam-Makwana/foodsaver) |
+| [**FoodSaver**](https://foodsaver.shyammakwana.com) | Share extra food with people nearby on a live map | 🟢 156 ms | [code](https://github.com/Shyam-Makwana/foodsaver) |
 | [**CyberBank**](https://cyberbank.shyammakwana.com) | A bank with transfers, approvals, disputes and statements | 🟢 129 ms | [code](https://github.com/Shyam-Makwana/cyberbank) |
-| [**BookEasy**](https://bookeasy.shyammakwana.com) | Hotel search and booking, owner tools, admin approvals | 🟢 125 ms | [code](https://github.com/Shyam-Makwana/bookeasy) |
-| [**CollegeConnect**](https://collegeconnect.shyammakwana.com) | Alumni network with events, jobs and mentoring | 🟢 123 ms | [code](https://github.com/Shyam-Makwana/collegeconnect) |
-| [**Pokédex**](https://pokedex.shyammakwana.com) | All 1025 Pokémon with compare, team check and a quiz | 🟢 131 ms | [code](https://github.com/Shyam-Makwana/pokedex) |
-| [**Corona Map**](https://corona-map.shyammakwana.com) | COVID-19 week by week on a replayable world map | 🟢 153 ms | [code](https://github.com/Shyam-Makwana/corona-map) |
-| [**GraphQL Playground**](https://graphql.shyammakwana.com) | A live GraphQL API you can query and change | 🟢 139 ms | [code](https://github.com/Shyam-Makwana/graphql-playground) |
-| [**Compiler**](https://compiler.shyammakwana.com) | FIRST and FOLLOW, LL(1) tables and a tiny compiler | 🟢 126 ms | [code](https://github.com/Shyam-Makwana/all-in-one-compiler) |
-| [**Text Utility**](https://text.shyammakwana.com) | Clean up, convert, count and compare text | 🟢 163 ms | [code](https://github.com/Shyam-Makwana/text-utility) |
-| [**Hangman**](https://hangman.shyammakwana.com) | Daily word, categories, hints and two players | 🟢 140 ms | [code](https://github.com/Shyam-Makwana/hangman) |
+| [**BookEasy**](https://bookeasy.shyammakwana.com) | Hotel search and booking, owner tools, admin approvals | 🟢 149 ms | [code](https://github.com/Shyam-Makwana/bookeasy) |
+| [**CollegeConnect**](https://collegeconnect.shyammakwana.com) | Alumni network with events, jobs and mentoring | 🟢 253 ms | [code](https://github.com/Shyam-Makwana/collegeconnect) |
+| [**Pokédex**](https://pokedex.shyammakwana.com) | All 1025 Pokémon with compare, team check and a quiz | 🟢 252 ms | [code](https://github.com/Shyam-Makwana/pokedex) |
+| [**Corona Map**](https://corona-map.shyammakwana.com) | COVID-19 week by week on a replayable world map | 🟢 263 ms | [code](https://github.com/Shyam-Makwana/corona-map) |
+| [**GraphQL Playground**](https://graphql.shyammakwana.com) | A live GraphQL API you can query and change | 🟢 252 ms | [code](https://github.com/Shyam-Makwana/graphql-playground) |
+| [**Compiler**](https://compiler.shyammakwana.com) | FIRST and FOLLOW, LL(1) tables and a tiny compiler | 🟢 361 ms | [code](https://github.com/Shyam-Makwana/all-in-one-compiler) |
+| [**Text Utility**](https://text.shyammakwana.com) | Clean up, convert, count and compare text | 🟢 300 ms | [code](https://github.com/Shyam-Makwana/text-utility) |
+| [**Hangman**](https://hangman.shyammakwana.com) | Daily word, categories, hints and two players | 🟢 365 ms | [code](https://github.com/Shyam-Makwana/hangman) |
 
-<sub>A GitHub Action opens every app and records the response time. Last check: Mon, 07 Dec 2026 00:55 UTC.</sub>
+<sub>A GitHub Action opens every app and records the response time. Last check: Mon, 07 Dec 2026 00:56 UTC.</sub>
 <!-- projects:end -->
 
 ## Play Hangman with everyone
